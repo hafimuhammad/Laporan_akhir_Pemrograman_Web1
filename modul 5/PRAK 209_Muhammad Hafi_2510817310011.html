@@ -1,0 +1,26 @@
+<html>
+<body>
+
+    <p>klik tombol berikut untuk menampilkan konfiramasi</p>
+
+    <button onclick="myFunction()">Klik Disini</button>
+
+    <p id="demo"></p>
+
+    <script>
+        function myFunction() 
+        {
+            var x;
+            
+            var name=prompt ("Silahkan masukan nama anda", "Muhammad Hafi")
+
+            if (name!=null)
+         {
+            x="selamat datang !" + name + "Bagaimana kabar anda hari ini?";
+            document.getElementById("demo").innerHTML = x;
+            }
+        }
+    </script>
+
+</body>
+</html>
